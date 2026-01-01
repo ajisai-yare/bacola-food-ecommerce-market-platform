@@ -1,0 +1,16 @@
+backend/crawler
+backend/import
+backend/node_modules
+backend/.env
+
+frontend/admin/node_modules
+frontend/admin/.env
+
+frontend/client/node_modules
+frontend/client/.env
+
+frontend/supplier/node_modules
+frontend/supplier/.env
+
+frontend/import
+frontend/node_modules
