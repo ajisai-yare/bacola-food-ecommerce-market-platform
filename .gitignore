@@ -14,3 +14,7 @@ frontend/supplier/.env
 
 frontend/import
 frontend/node_modules
+
+import/node_modules
+import/data
+import/src
